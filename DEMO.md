@@ -1,0 +1,2 @@
+## after successful installation and setup
+![this is how it should look after successful installation](https://github.com/jacksonsevendelta/RedditKarmaViewer/raw/master/images/how%20it%20should%20look.JPG)
